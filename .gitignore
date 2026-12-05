@@ -1,0 +1,24 @@
+# 输出文件与本地测试素材
+*.mp4
+*.m4s
+*.m4a
+
+# 日志 / 崩溃记录
+*.log
+.trace.log
+m4s_merger_error.log
+
+# ffmpeg 本体（自己放进来，不进仓库）
+ffmpeg.exe
+ffmpeg/
+bin/
+
+# 临时测试脚本
+.selftest*.ps1
+.shot.ps1
+.testout.txt
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
